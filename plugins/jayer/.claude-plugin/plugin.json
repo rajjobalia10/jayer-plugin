@@ -6,7 +6,7 @@
     "name": "Jayer",
     "url": "https://jayer.ai"
   },
-  "homepage": "https://jayer.ai/mcp/setup",
+  "homepage": "https://jayer.ai",
   "license": "LicenseRef-Proprietary",
   "keywords": [
     "website",
@@ -17,5 +17,10 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://jayer.ai/legal/privacy"
+  "privacyPolicyUrl": "https://jayer.ai/legal/privacy",
+  "displayName": "Jayer",
+  "repository": "https://github.com/rajjobalia10/jayer-plugin",
+  "supportUrl": "https://github.com/rajjobalia10/jayer-plugin/issues",
+  "documentationUrl": "https://jayer.ai/mcp/setup",
+  "termsOfServiceUrl": "https://jayer.ai/legal/terms"
 }
