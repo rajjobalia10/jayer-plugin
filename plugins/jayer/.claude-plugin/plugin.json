@@ -15,5 +15,7 @@
     "mcp"
   ],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://jayer.ai/legal/privacy"
 }

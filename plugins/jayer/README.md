@@ -9,7 +9,7 @@ Download the marketplace bundle (`jayer-plugins-1.0.0.zip`) linked from https://
 Claude Code:
 
 ```sh
-claude plugin marketplace add "$PWD"
+claude plugin marketplace add /path/to/jayer-plugins
 claude plugin install jayer@jayer-plugins
 ```
 
