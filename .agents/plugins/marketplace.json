@@ -1,0 +1,20 @@
+{
+  "name": "jayer-plugins",
+  "interface": {
+    "displayName": "Jayer Plugins"
+  },
+  "plugins": [
+    {
+      "name": "jayer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jayer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

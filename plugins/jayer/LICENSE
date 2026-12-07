@@ -1,0 +1,9 @@
+Copyright (c) 2026 Jayer. All rights reserved.
+
+This plugin package (its manifests, skills and references) is provided to
+connect AI clients to the hosted Jayer service at https://jayer.ai. You may
+install and use it unmodified with that service. It contains no Jayer
+application code, credentials or keys. Any other use, copying, modification
+or redistribution requires Jayer's written permission.
+
+THE PACKAGE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

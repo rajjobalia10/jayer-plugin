@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jayer": {
+      "type": "http",
+      "url": "https://jayer.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "jayer-plugins",
+  "owner": {
+    "name": "Jayer"
+  },
+  "metadata": {
+    "description": "Official Jayer plugin packages"
+  },
+  "plugins": [
+    {
+      "name": "jayer",
+      "source": "./plugins/jayer",
+      "description": "Build and edit websites in Jayer: pages, layers, components, tokens, CMS and publishing, in each project's own brand.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Jayer",
+        "url": "https://jayer.ai"
+      },
+      "license": "LicenseRef-Proprietary"
+    }
+  ]
+}

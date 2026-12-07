@@ -1,0 +1,19 @@
+{
+  "name": "jayer",
+  "version": "1.0.0",
+  "description": "Build and edit websites in Jayer: pages, layers, components, tokens, CMS and publishing, in each project's own brand.",
+  "author": {
+    "name": "Jayer",
+    "url": "https://jayer.ai"
+  },
+  "homepage": "https://jayer.ai/mcp/setup",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "website",
+    "design",
+    "cms",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
